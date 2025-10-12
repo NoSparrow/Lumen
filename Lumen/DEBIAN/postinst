@@ -41,12 +41,12 @@ echo "[INFO] Installing PySide6..."
 $PIP_CMD install PySide6 --no-cache-dir
 
 # --- [5] Refresh desktop and icons ---
-if [ -x /usr/bin/update-desktop-database ]; then
+if command -v update-desktop-database >/dev/null 2>&1; then
     echo "[INFO] Updating desktop database..."
     update-desktop-database /usr/share/applications
 fi
 
-if [ -x /usr/bin/gtk-update-icon-cache ]; then
+if command -v gtk-update-icon-cache >/dev/null 2>&1; then
     echo "[INFO] Updating GTK icon cache..."
     gtk-update-icon-cache /usr/share/icons/hicolor
 fi
