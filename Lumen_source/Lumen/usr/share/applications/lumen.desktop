@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Lumen
+GenericName=Monitor Brightness Controller
+Comment=Adjust monitor brightness (software and hardware)
+Exec=/usr/bin/lumen
+Icon=lumen
+Terminal=false
+Type=Application
+Categories=Utility;Settings;
+StartupNotify=true
+

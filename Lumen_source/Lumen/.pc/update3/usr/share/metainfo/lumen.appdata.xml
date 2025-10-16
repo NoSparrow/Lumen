@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop">
+  <id>lumen.desktop</id>
+  <name>Lumen</name>
+  <summary>Graphical monitor brightness adjustment tool</summary>
+  <description>
+    Lumen is a graphical application written in Python (PySide6) 
+    that allows you to discover and manage monitors connected to your system.
+    It allows you to adjust the brightness by hardware (DDC/CI) and software (xrandr),
+    supports multiple monitors, and remembers user settings.
+
+    Additional info:
+
+    - Download size (via post-install scripts, including virtual environment): ~250 MB
+    - Installed size on disk: ~628 MB
+  </description>
+  <url type="homepage">https://github.com/NoSparrow/Lumen</url>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <developer_name>Marcin Wróblewski</developer_name>
+  <category type="DesktopApplication/Utility"/>
+  
+  <icon type="full">
+    <filename>lumen</filename>
+  </icon>
+
+  <screenshots>
+    <screenshot type="default">/usr/share/screenshots/lumen-1.png</screenshot>
+    <screenshot type="default">/usr/share/screenshots/lumen-2.png</screenshot>
+    <screenshot type="default">/usr/share/screenshots/lumen-3.png</screenshot>
+    <screenshot type="default">/usr/share/screenshots/lumen-4.png</screenshot>
+  </screenshots>
+
+  <provides>
+    <binary>lumen</binary>
+  </provides>
+
+  <releases>
+    <release version="1.0.0" distribution="noble" />
+  </releases>
+</component>
+

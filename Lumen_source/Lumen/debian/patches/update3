@@ -1,0 +1,115 @@
+Description: <Ikon bug repair>
+ TODO: Put a short summary on the line above and replace this paragraph
+ with a longer explanation of this change. Complete the meta-information
+ with other relevant fields (see below for details). To make it easier, the
+ information below has been extracted from the changelog. Adjust it or drop
+ it.
+ .
+ lumen (1.0.0-8) noble; urgency=medium
+ .
+   * Icon bug repair.
+Author: Marcin Wróblewski <wroblewski.m@int.pl>
+
+---
+The information above should follow the Patch Tagging Guidelines, please
+checkout https://dep.debian.net/deps/dep3/ to learn about the format. Here
+are templates for supplementary fields that you might want to add:
+
+Origin: (upstream|backport|vendor|other), (<patch-url>|commit:<commit-id>)
+Bug: <upstream-bugtracker-url>
+Bug-Debian: https://bugs.debian.org/<bugnumber>
+Bug-Ubuntu: https://launchpad.net/bugs/<bugnumber>
+Forwarded: (no|not-needed|<patch-forwarded-url>)
+Applied-Upstream: <version>, (<commit-url>|commit:<commid-id>)
+Reviewed-By: <name and email of someone who approved/reviewed the patch>
+Last-Update: 2025-10-16
+
+--- lumen-1.0.0.orig/usr/share/metainfo/lumen.appdata.xml
++++ lumen-1.0.0/usr/share/metainfo/lumen.appdata.xml
+@@ -1,42 +1,59 @@
+ <?xml version="1.0" encoding="UTF-8"?>
+-<component type="desktop">
+-  <id>lumen.desktop</id>
++<component type="desktop-application">
++  <id>com.github.nosparrow.lumen.desktop</id>
+   <name>Lumen</name>
+   <summary>Graphical monitor brightness adjustment tool</summary>
+-  <description>
+-    Lumen is a graphical application written in Python (PySide6) 
+-    that allows you to discover and manage monitors connected to your system.
+-    It allows you to adjust the brightness by hardware (DDC/CI) and software (xrandr),
+-    supports multiple monitors, and remembers user settings.
+ 
+-    Additional info:
++  <developer_name>Marcin Wróblewski</developer_name>
++  <project_license>MIT</project_license>
++  <metadata_license>CC0-1.0</metadata_license>
+ 
+-    - Download size (via post-install scripts, including virtual environment): ~250 MB
+-    - Installed size on disk: ~628 MB
++  <description>
++    <p>
++      Lumen is a graphical tool for adjusting monitor brightness using both
++      hardware (DDC/CI) and software (xrandr) methods.
++    </p>
++    <p>
++      It supports multiple monitors, remembers user settings, and provides
++      a simple and intuitive interface.
++    </p>
++    <p>
++      <b>Download size:</b> ~250 MB<br/>
++      <b>Installed size:</b> ~628 MB
++    </p>
+   </description>
+-  <url type="homepage">https://github.com/NoSparrow/Lumen</url>
+-  <metadata_license>MIT</metadata_license>
+-  <project_license>MIT</project_license>
+-  <developer_name>Marcin Wróblewski</developer_name>
+-  <category type="DesktopApplication/Utility"/>
+-  
+-  <icon type="full">
+-    <filename>lumen</filename>
+-  </icon>
++
++  <launchable type="desktop-id">lumen.desktop</launchable>
++  <categories>
++    <category>Utility</category>
++    <category>Settings</category>
++  </categories>
++
++  <icon type="remote">https://raw.githubusercontent.com/NoSparrow/Lumen/main/usr/share/icons/hicolor/64x64/apps/lumen.png</icon>
+ 
+   <screenshots>
+-    <screenshot type="default">/usr/share/screenshots/lumen-1.png</screenshot>
+-    <screenshot type="default">/usr/share/screenshots/lumen-2.png</screenshot>
+-    <screenshot type="default">/usr/share/screenshots/lumen-3.png</screenshot>
+-    <screenshot type="default">/usr/share/screenshots/lumen-4.png</screenshot>
++    <screenshot type="default">
++      <image>https://raw.githubusercontent.com/NoSparrow/Lumen/main/screenshots/lumen-1.png</image>
++    </screenshot>
++    <screenshot>
++      <image>https://raw.githubusercontent.com/NoSparrow/Lumen/main/screenshots/lumen-2.png</image>
++    </screenshot>
++    <screenshot>
++      <image>https://raw.githubusercontent.com/NoSparrow/Lumen/main/screenshots/lumen-3.png</image>
++    </screenshot>
++    <screenshot>
++      <image>https://raw.githubusercontent.com/NoSparrow/Lumen/main/screenshots/lumen-4.png</image>
++    </screenshot>
+   </screenshots>
+ 
+-  <provides>
+-    <binary>lumen</binary>
+-  </provides>
++  <url type="homepage">https://github.com/NoSparrow/Lumen</url>
+ 
+   <releases>
+-    <release version="1.0.0" distribution="noble" />
++    <release version="1.0.0-6" date="2025-10-16">
++      <description>
++        <p>Added screenshots and improved application metadata for AppStream integration.</p>
++      </description>
++    </release>
+   </releases>
+ </component>
+ 

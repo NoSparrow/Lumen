@@ -1,0 +1,55 @@
+#!/bin/bash
+set -e
+# postinst for Lumen
+
+echo ">>> Running post-installation tasks for Lumen..."
+
+APP_DIR="/usr/share/lumen"
+VENV_DIR="$APP_DIR/venv"
+
+# --- [1] Check Python dependencies ---
+for pkg in python3 python3-venv python3-pip; do
+    if ! dpkg -s "$pkg" >/dev/null 2>&1; then
+        echo ">>> Installing missing dependency: $pkg"
+        apt-get update -qq || true
+        apt-get install -y "$pkg" || true
+    fi
+done
+
+# --- [2] Create virtual environment if needed ---
+if [ ! -d "$VENV_DIR" ]; then
+    echo ">>> Creating virtual environment in $VENV_DIR..."
+    python3 -m venv "$VENV_DIR" || {
+        echo "!!! ERROR: Could not create virtual environment."
+        exit 1
+    }
+fi
+
+# --- [3] Ensure pip is available ---
+if [ ! -f "$VENV_DIR/bin/pip" ]; then
+    echo ">>> Bootstrapping pip inside venv..."
+    "$VENV_DIR/bin/python" -m ensurepip --upgrade || true
+fi
+
+# --- [4] Upgrade pip and install PySide6 ---
+PIP_CMD="$VENV_DIR/bin/python -m pip"
+
+echo ">>> Upgrading pip..."
+$PIP_CMD install --upgrade pip --no-cache-dir || true
+
+echo ">>> Installing PySide6..."
+$PIP_CMD install --upgrade PySide6 --no-cache-dir || true
+
+# --- [5] Update desktop entries and icons ---
+if command -v update-desktop-database >/dev/null 2>&1; then
+    echo ">>> Updating desktop database..."
+    update-desktop-database /usr/share/applications || true
+fi
+
+if command -v gtk-update-icon-cache >/dev/null 2>&1; then
+    echo ">>> Updating GTK icon cache..."
+    gtk-update-icon-cache /usr/share/icons/hicolor || true
+fi
+
+echo ">>> [SUCCESS] Lumen installation completed."
+exit 0
