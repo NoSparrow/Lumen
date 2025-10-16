@@ -1,0 +1,50 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Mon, 16 Oct 2025 19:50:00 +0200
+Source: lumen
+Built-For-Profiles: noudeb
+Architecture: source
+Version: 1.0.0-9
+Distribution: noble
+Urgency: medium
+Maintainer: Marcin Wróblewski <wroblewski.m@int.pl>
+Changed-By: Marcin Wróblewski <wroblewski.m@int.pl>
+Changes:
+ lumen (1.0.0-9) noble; urgency=medium
+ .
+   * Dependency repair.
+Checksums-Sha1:
+ 6bf3708f5448e7f63721f5f57b299997bfcd9745 1786 lumen_1.0.0-9.dsc
+ 7b83ddbde71fece5434726775741b9b78ced78ac 20583 lumen_1.0.0.orig.tar.gz
+ d137a76d61bc4c43e7b8efb220de8c14eb2775d9 195976 lumen_1.0.0-9.debian.tar.xz
+ 3efb5762953cb85f4af4d5632b14089a4054f049 7808 lumen_1.0.0-9_source.buildinfo
+Checksums-Sha256:
+ e59b145a723ededc26edf70716c1e4f438e1eeddd570c73195ced8ea36fd2bc6 1786 lumen_1.0.0-9.dsc
+ d1259f3d0ebb96ee38addfe078d46d6aa7792bdec99272870b041b17e5678e98 20583 lumen_1.0.0.orig.tar.gz
+ a79100358f19ba848d24a93becb50ac4bcdeb77a79433cca145217003540fe71 195976 lumen_1.0.0-9.debian.tar.xz
+ 0eafd90de122d7cc0e91c29e3e3ea0a2dbd2a5127551936ba8f184563245acab 7808 lumen_1.0.0-9_source.buildinfo
+Files:
+ dac5f012b1cab0825a13fa480e330ccf 1786 utils optional lumen_1.0.0-9.dsc
+ e573d2875e84f217e7831990a3a131da 20583 utils optional lumen_1.0.0.orig.tar.gz
+ 00a1ef3505f8ad6b307099ec76545b69 195976 utils optional lumen_1.0.0-9.debian.tar.xz
+ 7ea4acb23524417419f137142762eed0 7808 utils optional lumen_1.0.0-9_source.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJIBAEBCgAyFiEElvZhMgnvsJ0bOSr8tA9+zKG51nQFAmjxLmMUHHdyb2JsZXdz
+a2kubUBpbnQucGwACgkQtA9+zKG51nS1zA//X/wgF+ngU7EZ6durwI9G0BOcypIs
+rhoVtFIoVYOhKxAmcpDaxK5UwIpxlA3yZKvCkty9Piqhvx0PPP4a5D3XeKnSxcPJ
+xgNS2ghVc6nZ4Ps6vZB1wVM+JQtuEuOuNstIvGED0h67hn67mSvBuXqMZzOZQFVj
+l3qE+OzmePxi/11MGnNbHSLKnj16rmA1bM5T2sBhvsxISoTj4tf9dJXfwD3vWKo9
+uPyi5vLDBlCyMn/UCg+iFNkvihgKi4uE++pIMJOZQBovG4VMwTYfmM1x0LnlITbu
+ClpvaMhlUz8QUiPFq6FQ+TohbnkoG90xdWmlqAU69hRK8D+Q/kRyjbMV8qZZrCbZ
+hzcz3IrqCa1h56XiHLcDgkqOf8hK3vGfkECwh/cGQ0AsI1fMZ64sEhp4HwcQxxaC
+n/ThrMxOp714e7mOwypZqXQ3AJa0u0y55XcQEtliMdBZU4e+hFXSVojB2btz4kQG
+osRiRWJ1ELL4ym6WG5FlD1KDjvP7/e5CsrC3TOSOkO0Da/ei09O83Q7cWwUdBqgS
+tIlAAopFSG0jPESob1xF9FkLamt4KX44EBvcMxkQsGCjQPGfDHKBR7NKj+DrMGuN
+ySZr5YMaTsdDQ0RkrMQo9lNohxOpXR2IHF8l8b1UI5JMpCWU9IpjVrb9Y3+ku6Cj
+3KrV+kIWHceRfwk=
+=4PYq
+-----END PGP SIGNATURE-----

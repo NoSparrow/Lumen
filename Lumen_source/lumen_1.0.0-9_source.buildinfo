@@ -4,16 +4,16 @@ Hash: SHA512
 Format: 1.0
 Source: lumen
 Architecture: source
-Version: 1.0.0-8
+Version: 1.0.0-9
 Checksums-Md5:
- d4170369fb4bdecd157479c0c42b715f 1777 lumen_1.0.0-8.dsc
+ dac5f012b1cab0825a13fa480e330ccf 1786 lumen_1.0.0-9.dsc
 Checksums-Sha1:
- 074df80ed6b282d51a90be295887492a24e65332 1777 lumen_1.0.0-8.dsc
+ 6bf3708f5448e7f63721f5f57b299997bfcd9745 1786 lumen_1.0.0-9.dsc
 Checksums-Sha256:
- d208469c7980abbeba6a566346747243a03bdc36f7514fa253d222cfa8bff7e7 1777 lumen_1.0.0-8.dsc
+ e59b145a723ededc26edf70716c1e4f438e1eeddd570c73195ced8ea36fd2bc6 1786 lumen_1.0.0-9.dsc
 Build-Origin: Ubuntu
 Build-Architecture: amd64
-Build-Date: Thu, 16 Oct 2025 03:51:26 +0200
+Build-Date: Thu, 16 Oct 2025 19:41:53 +0200
 Build-Tainted-By:
  merged-usr-via-aliased-dirs
  usr-local-has-programs
@@ -203,22 +203,22 @@ Environment:
  DEB_BUILD_OPTIONS="parallel=16"
  DEB_BUILD_PROFILES="noudeb"
  LANG="pl_PL.UTF-8"
- SOURCE_DATE_EPOCH="1760579400"
+ SOURCE_DATE_EPOCH="1760637000"
 
 -----BEGIN PGP SIGNATURE-----
 
-iQJIBAEBCgAyFiEElvZhMgnvsJ0bOSr8tA9+zKG51nQFAmjwT6UUHHdyb2JsZXdz
-a2kubUBpbnQucGwACgkQtA9+zKG51nTCvw//XSamSbbpf8A8HiHNpW7Xg49xxWxS
-b/GisXix4mFokq8GZ+lrdMWyjNqhY/WEUplasnK6GUEDCgPOloNB0pyMrFQMrdrH
-V4xce3BynBZwgKyZCEpA+c65v4Kma0QhMFE10PVNHCPW8WaEhi0U27Ar6huhv/10
-XnlnVfwLojre5ejw4WuxV7KYYSWTFjVsjR0s4dGevOH7GkKCrH97LaazOaCenx1J
-yREfCeRK/sZ43skkifdTHL0Xp6i5e11UHkKLr4/r4avpfBwTJVh4q7ty8CVzOenb
-YWoH2W/NoakRijcnOE7KfpNvs0017q69G1mayrd/OQ85hrnWeIXVYa5dA1CBLcHA
-stm+/u0ni89mJU21batuBYk1Qt38ADfLLhxAZW/ZTLbNsm2X8M5jK7/vapYwhUJx
-Azc3ChFVkYEPYXXt8osVvL1XOKvYNHFNVqZdFv2PozAx7Y3CBUZTPX+aw+YPENbT
-hxmxoL6Vvo1s8ry8SBQpDmlEZkjuJztjmOtxH8ymHsyD6xIaVITHQaIJpUqSHp+0
-fGQHV2viYcMZosFawccdnZABNwObtLxNZjspJJz6YAnx6gizKoe9dMiQNAx2IjQN
-vzWBnDysNp4LAJnTzjQaLg6Q9zqLSi21epGEs1Bd3t02q9IaEYu+8QmNkBD694OV
-BQmEsiCCp3lKX7Q=
-=Vcle
+iQJIBAEBCgAyFiEElvZhMgnvsJ0bOSr8tA9+zKG51nQFAmjxLmIUHHdyb2JsZXdz
+a2kubUBpbnQucGwACgkQtA9+zKG51nQkQQ//UcbUxGgC2C8EkWYGEPePyWgyZB1e
+FYZkDKhUE5C8xVMiv+MzLHXM/WuNi7K7Ip9ZDyeZaMJoE0cYpcqcTVuJR3fql+5H
+GaBoG/Fo7Kau057atHRwArnd6V25V6SgDeo77QU1PExkk3rKe/5xuGc+QA7Bp2Wc
+3J1ljBJdAI3jh9DB9IqfcuSUtrP+ZGe5NnRvukUot1Qml/mBRvlCU2vq0KjarceD
+CTqk6MTKmbuw7OFtD5SWsqAQQWv7+bkSaNU58ZnyIB9wMFm1vc+ElaoXUEmKNdsT
+Fk2RQyY6LXNmxTZ8qYyMe2hP9h0qK2/DCiNlwdFiii0N+ujcZn1gyrE0W33UMka+
+g+UuWTcaIsee9CPiCh5OjR3oa8NTqFQB6UzIDiDX/DTV6SUUubzwjEDzo3B1emCc
+pN+LeY1bgZHFxY0CVfKE7sR4enNX63FIadUA50H26lJt2peMwlsW9xCwP4yX+3U8
+A/PdXQggz9NOscwoTC1+M6W4At9cd+QmdZrUO0FVuJazykCl8zyxbj0yTw4YszLK
+jccjASnmh3c3MAYKAMqIhcdiOCqUA76nIXUaUxt/Dsc66hZW2A2hqFbtqDmhcdGk
+y9qzWSoiw1EfkwjPVu5lOmjkM4u8t3tTZ4zv4GZ1t/dE1Wv+9aPD7iFjeaO1jffj
+zMl2LbhWzsXar+M=
+=6Mxn
 -----END PGP SIGNATURE-----

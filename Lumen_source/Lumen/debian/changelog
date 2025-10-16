@@ -1,6 +1,6 @@
-lumen (1.0.0-8) noble; urgency=medium
+lumen (1.0.0-9) noble; urgency=medium
 
-  * Icon bug repair.
+  * Dependency repair.
 
- -- Marcin Wróblewski <wroblewski.m@int.pl>  Mon, 16 Oct 2025 03:50:00 +0200
+ -- Marcin Wróblewski <wroblewski.m@int.pl>  Mon, 16 Oct 2025 19:50:00 +0200
 
