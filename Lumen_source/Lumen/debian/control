@@ -9,7 +9,7 @@ Installed-Size: 643276
 
 Package: lumen
 Architecture: all
-Depends: ${python3:Depends}, ${misc:Depends}, ddcutil, x11-xserver-utils, libxcb-xinerama0, libxcb-cursor0, libx11-xcb1, libxrender1, libxi6, libxrandr2, libxfixes3, libxkbcommon-x11-0
+Depends: ${python3:Depends}, ${misc:Depends}, python3, python3-venv, python3-pip, ddcutil, x11-xserver-utils, libxcb-xinerama0, libxcb-cursor0, libx11-xcb1, libxrender1, libxi6, libxrandr2, libxfixes3, libxkbcommon-x11-0
 Description: Graphical monitor brightness adjustment application
  Lumen is a graphical application written in Python (PySide6)
  that allows you to discover and manage monitors connected to your system.
