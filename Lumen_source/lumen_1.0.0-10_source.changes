@@ -1,0 +1,51 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Sun, 22 Nov 2026 12:42:02 +0100
+Source: lumen
+Built-For-Profiles: noudeb
+Architecture: source
+Version: 1.0.0-10
+Distribution: noble
+Urgency: medium
+Maintainer: Marcin Wróblewski <wroblewski.m@int.pl>
+Changed-By: Marcin Wróblewski <wroblewski.m@int.pl>
+Changes:
+ lumen (1.0.0-10) noble; urgency=medium
+ .
+   * Fix installation: add python3-venv and python3-pip to Depends,
+     remove apt-get from postinst, recreate broken venv.
+Checksums-Sha1:
+ 22328db5cf6441f11d307ae0f220b946520d0c22 1790 lumen_1.0.0-10.dsc
+ 7b83ddbde71fece5434726775741b9b78ced78ac 20583 lumen_1.0.0.orig.tar.gz
+ 5ea8a1d51b17117ed63cc824992b86b9c0258e3d 196060 lumen_1.0.0-10.debian.tar.xz
+ e0fd27a4e9326b75d1b154924148a3cfcb0ee9ae 7874 lumen_1.0.0-10_source.buildinfo
+Checksums-Sha256:
+ 20186bea5d552e9e8433bd715306a1afeb62977579876facd50cb573d8fbeac7 1790 lumen_1.0.0-10.dsc
+ d1259f3d0ebb96ee38addfe078d46d6aa7792bdec99272870b041b17e5678e98 20583 lumen_1.0.0.orig.tar.gz
+ 9c1b5592f5275e9b23db1b586e70867cc7ff562255c63c7c496d91185138d13b 196060 lumen_1.0.0-10.debian.tar.xz
+ 1e7c1c07f3c06afb665b932bcfd1abca8ea33829ab4fe4f545588ec06ba174d0 7874 lumen_1.0.0-10_source.buildinfo
+Files:
+ de560bb83ea55ae7d12c43fd58943791 1790 utils optional lumen_1.0.0-10.dsc
+ e573d2875e84f217e7831990a3a131da 20583 utils optional lumen_1.0.0.orig.tar.gz
+ c6940adb85e8416fb6b211ab745e553b 196060 utils optional lumen_1.0.0-10.debian.tar.xz
+ fff10c596c03618844b26411ea642a71 7874 utils optional lumen_1.0.0-10_source.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJIBAEBCgAyFiEEAE78ybPDSfT/bpPKmWL4xiNEDrUFAmsC2SYUHHdyb2JsZXdz
+a2kubUBpbnQucGwACgkQmWL4xiNEDrUsohAAhbLYHJ2YlPNNnPw3OqjkeqjMkzuH
+FqueGX0vjbIkqAXXMzm9d7QmxdaGNOUDUHucI9RVtR9GkV1KrxuKAWIF7utRzr26
+KF2oyecx8pe8QcA1a8y6L20bALA5WK38PNu+pRaLDFzuIKOgAVG5S+auWE8uqNKq
+9tkgpQCBtQyHAx4jJSg/tWvAIC8VjuGps82EhVLgxGsFIh3f3w+JEuSE48l6cQqk
+EHldE7KQ5+EI2GH97jaNaCXEHqQsHQL042TPYuKHW2V0HJ8kataflGi9/Ou3a4jd
+LyOWDwFt2Fx8HfBlWVHz46/wpME0fwYrGCc8bs0lOaUNAdrQNe4S6sFi5rLUy3fo
+5AUddfNdWTtEVTZF5T9wijxRcMjinI+pDNUYyAa14RCpciQ36AkhkAUSfTFCnwLE
+BFmEedq4qLjWN+ntwmGDl+5kcsil1pUHjG3JfTjIIv7GvuOg9sfmrMhZJkBGnjxR
+YEhYhP3MSBR7hiLfTMA/miUGLEnoZ3GwJWnwZabw9LkQIsHdDgU5NBOeOE1LoCH5
+sBSum02UVuNeCiRQVYRwvZ3ZHWcu6bQi0NbZ7HrHMwx4aVe/fd7XxQlT4JRZSLCD
+4cnAuqTgT7ptv+t60nAiR4y74koZxyDp70oeVg3b/9B8VuR+MSXNfQK3/iBgo2/n
+DsnafQmkJwbMj9g=
+=eI0J
+-----END PGP SIGNATURE-----
