@@ -1,0 +1,41 @@
+Source: lumen
+Section: utils
+Priority: optional
+Maintainer: Marcin Wróblewski <wroblewski.m@int.pl>
+Build-Depends: debhelper-compat (= 13), dh-python, python3
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+Homepage: https://github.com/NoSparrow/Lumen
+Vcs-Browser: https://github.com/NoSparrow/Lumen
+Vcs-Git: https://github.com/NoSparrow/Lumen.git
+
+Package: lumen
+Architecture: all
+Depends: ${misc:Depends},
+         ${python3:Depends},
+         python3 (>= 3.12),
+         python3-pyqt6 | python3-pyside6.qtwidgets,
+         ddcutil,
+         libx11-6,
+         libxrandr2,
+         x11-xserver-utils
+Recommends: libglib2.0-bin,
+            qt6-gtk-platformtheme
+Description: monitor brightness, night light and keyboard backlight control
+ Lumen is a graphical tool for X11 desktops that adjusts the brightness of
+ every connected monitor, both in software (gamma ramp) and in hardware
+ (DDC/CI), and adds a night light with an adjustable colour temperature.
+ .
+ Features:
+  * software brightness and colour temperature combined in one gamma ramp,
+    so dimming and warming can be used together, separately per monitor
+  * hardware brightness through ddcutil, also with several monitors
+  * night light 1700-6500 K with a preview; warns about other night lights
+    (Cinnamon, GNOME, redshift, gammastep)
+  * keyboard backlight: kernel LED devices (laptops) without root, and PC
+    keyboards switched by the Scroll Lock LED; optional protection against
+    the backlight being turned off
+  * remembers settings; English and Polish user interface
+ .
+ Lumen uses PyQt6 (or PySide6) from the distribution and follows the
+ desktop theme.

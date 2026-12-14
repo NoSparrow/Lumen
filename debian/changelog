@@ -1,0 +1,36 @@
+lumen (1.1.0-1) noble; urgency=medium
+
+  * New upstream release 1.1.0.
+    - Night light: colour temperature 1700-6500 K with a preview, set
+      separately for each monitor and combined with software brightness.
+    - Keyboard backlight: kernel LED devices without root (systemd-logind),
+      the Scroll Lock LED, and an option that keeps the backlight on.
+    - Monitors and Keyboard tabs; new application icon.
+    - Hardware brightness is sent to the right monitor (selected by EDID)
+      and only after the slider stops moving.
+    - Custom monitor names are now shown.
+    - Window follows the desktop theme with PyQt6 from the distribution.
+  * Use python3-pyqt6 (or python3-pyside6) from the archive instead of
+    PySide6 installed with pip into a virtual environment: no download
+    during installation and about 600 MB less disk space. The old
+    virtual environment is removed on upgrade.
+  * Packaging rewritten: dh_python3 for the private module directory,
+    install/docs/manpages files, AppStream metainfo
+    io.github.nosparrow.Lumen, no files in /usr/share/screenshots.
+  * Removal still deletes the settings of all users and leaves nothing
+    in /usr/share/lumen.
+
+ -- Marcin Wróblewski <wroblewski.m@int.pl>  Mon, 14 Dec 2026 12:00:00 +0100
+
+lumen (1.0.0-10) noble; urgency=medium
+
+  * Fix installation: add python3-venv and python3-pip to Depends,
+    remove apt-get from postinst, recreate broken venv.
+
+ -- Marcin Wróblewski <wroblewski.m@int.pl>  Sun, 22 Nov 2026 12:42:02 +0100
+
+lumen (1.0.0-9) noble; urgency=medium
+
+  * Dependency repair.
+
+ -- Marcin Wróblewski <wroblewski.m@int.pl>  Thu, 16 Oct 2025 19:50:00 +0200

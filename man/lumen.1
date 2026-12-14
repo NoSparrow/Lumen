@@ -1,0 +1,85 @@
+.TH LUMEN 1 "December 2026" "Lumen 1.1.0" "User Commands"
+.SH NAME
+lumen \- monitor brightness, night light and keyboard backlight control
+.SH SYNOPSIS
+.B lumen
+.RB [ \-\-terminal ]
+.RB [ \-\-version ]
+.RB [ \-\-help ]
+.SH DESCRIPTION
+.B Lumen
+is a graphical tool for X11 desktops. The
+.B Monitors
+tab lists every display output with:
+.IP \[bu] 2
+software brightness (5\-100%), applied as a gamma ramp;
+.IP \[bu]
+hardware brightness (0\-100%) through DDC/CI with
+.BR ddcutil (1);
+.IP \[bu]
+a night light with a colour temperature of 1700\-6500 K and a five\-second preview.
+.PP
+Software brightness and colour temperature are combined into one gamma ramp,
+so they can be changed together and in any order. Each monitor is set separately.
+Lumen warns when another night light (Cinnamon, GNOME, redshift, gammastep)
+is active and can switch off the Cinnamon or GNOME one.
+.PP
+The
+.B Keyboard
+tab controls kernel keyboard backlight devices
+.RI ( /sys/class/leds/*kbd_backlight* )
+through systemd\-logind or elogind, without root, and the Scroll Lock LED that
+switches the backlight of many PC keyboards. The
+.I Prevent the backlight from turning off
+option switches the backlight back on, while Lumen is running, when the system
+turns it off.
+.SH OPTIONS
+.TP
+.B \-\-terminal
+Run Lumen in a terminal window to see its messages.
+.TP
+.B \-\-version
+Print the version and exit.
+.TP
+.BR \-h ", " \-\-help
+Print a short help and exit.
+.SH ENVIRONMENT
+.TP
+.B LUMEN_QT
+.B pyqt6
+or
+.BR pyside6 :
+force the Qt bindings.
+.TP
+.B LUMEN_THEME
+.B system
+(default),
+.BR dark ,
+.B light
+or
+.B native
+(keep the Qt defaults).
+.TP
+.B LUMEN_DEBUG
+When set, print the Qt bindings, Qt version and detected theme.
+.TP
+.B LUMEN_PYTHON
+Python interpreter used by the launcher.
+.SH FILES
+.TP
+.I ~/.config/lumen/settings.json
+Settings saved when \(lqRemember settings\(rq is checked.
+.SH NOTES
+Brightness and colour temperature stay applied after Lumen is closed and are
+reset when the X session ends. Lumen does not work in Wayland sessions.
+.PP
+Hardware brightness needs DDC/CI to be enabled in the monitor menu and access
+to the I2C devices (the
+.B i2c\-dev
+kernel module).
+.SH SEE ALSO
+.BR ddcutil (1),
+.BR xrandr (1),
+.BR xset (1)
+.SH AUTHOR
+Marcin Wr\['o]blewski. Project page: https://github.com/NoSparrow/Lumen

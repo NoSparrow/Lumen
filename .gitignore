@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Debian build output (created inside debian/)
+debian/lumen/
+debian/.debhelper/
+debian/debhelper-build-stamp
+debian/files
+debian/*.substvars
+debian/*.debhelper
+debian/*.debhelper.log
+.pc/
+
+# Packages and build logs, if copied into the repository
+*.deb
+*.ddeb
+*.dsc
+*.changes
+*.buildinfo
+*.build
+*.upload
+*.orig.tar.*
+*.debian.tar.*
+
+# Editors
+.vscode/
+.idea/
+*~

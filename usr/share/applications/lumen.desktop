@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Lumen
+GenericName=Display Brightness
+GenericName[pl]=Jasność ekranu
+Comment=Adjust monitor brightness, night light and keyboard backlight
+Comment[pl]=Jasność monitorów, nocne światło i podświetlenie klawiatury
+Exec=lumen
+Icon=lumen
+Terminal=false
+Categories=Utility;Settings;HardwareSettings;
+Keywords=brightness;monitor;display;night light;color temperature;gamma;ddc;keyboard;backlight;
+Keywords[pl]=jasność;monitor;ekran;nocne światło;temperatura barwowa;gamma;ddc;klawiatura;podświetlenie;
+StartupNotify=true

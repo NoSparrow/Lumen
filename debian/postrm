@@ -1,0 +1,25 @@
+#!/bin/sh
+set -e
+
+remove_user_settings() {
+    getent passwd | while IFS=: read -r _name _pw uid _gid _gecos home _shell; do
+        if [ "$uid" -eq 0 ] || [ "$uid" -ge 1000 ]; then
+            if [ -n "$home" ] && [ -d "$home/.config/lumen" ]; then
+                rm -rf -- "$home/.config/lumen"
+            fi
+        fi
+    done
+}
+
+case "$1" in
+    remove|purge)
+        # Leave no traces: per-user settings and anything left in the
+        # application directory (old virtual environment, byte-code caches).
+        remove_user_settings
+        rm -rf /usr/share/lumen
+        ;;
+esac
+
+#DEBHELPER#
+
+exit 0

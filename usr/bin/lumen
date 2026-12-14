@@ -1,0 +1,12 @@
+#!/bin/sh
+# Lumen launcher. Override the interpreter with LUMEN_PYTHON=/path/to/python3.
+set -e
+
+MAIN=/usr/share/lumen/main.py
+PYTHON=${LUMEN_PYTHON:-/usr/bin/python3}
+
+if [ "$1" = "--terminal" ]; then
+    shift
+    exec x-terminal-emulator -e "$PYTHON" "$MAIN" "$@"
+fi
+exec "$PYTHON" "$MAIN" "$@"

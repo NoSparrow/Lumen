@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.nosparrow.Lumen</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+
+  <name>Lumen</name>
+  <summary>Monitor brightness, night light and keyboard backlight</summary>
+  <summary xml:lang="pl">Jasność monitorów, nocne światło i podświetlenie klawiatury</summary>
+
+  <developer id="io.github.nosparrow">
+    <name>Marcin Wróblewski</name>
+  </developer>
+
+  <description>
+    <p>
+      Lumen adjusts the brightness of every connected monitor, both in software
+      (gamma) and in hardware (DDC/CI), and adds a per-monitor night light.
+    </p>
+    <ul>
+      <li>Software brightness and colour temperature that work together</li>
+      <li>Hardware brightness through DDC/CI, also with several monitors</li>
+      <li>Night light 1700–6500 K with a preview, separately for each monitor</li>
+      <li>Keyboard backlight: laptops, keyboards with a kernel driver and keyboards switched by the Scroll Lock LED</li>
+      <li>Option that keeps the keyboard backlight from turning off</li>
+      <li>Remembers settings; English and Polish interface</li>
+    </ul>
+    <p>Lumen works in X11 sessions.</p>
+  </description>
+  <description xml:lang="pl">
+    <p>
+      Lumen reguluje jasność każdego podłączonego monitora, programowo (gamma)
+      i sprzętowo (DDC/CI), oraz dodaje nocne światło dla każdego monitora osobno.
+    </p>
+    <ul>
+      <li>Jasność programowa i temperatura barwowa działające razem</li>
+      <li>Jasność sprzętowa przez DDC/CI, także przy kilku monitorach</li>
+      <li>Nocne światło 1700–6500 K z podglądem, osobno dla każdego monitora</li>
+      <li>Podświetlenie klawiatury: laptopy, klawiatury ze sterownikiem w jądrze oraz klawiatury włączane diodą Scroll Lock</li>
+      <li>Opcja zapobiegająca wyłączaniu podświetlenia klawiatury</li>
+      <li>Zapamiętywanie ustawień; interfejs polski i angielski</li>
+    </ul>
+    <p>Lumen działa w sesji X11.</p>
+  </description>
+
+  <launchable type="desktop-id">lumen.desktop</launchable>
+  <replaces>
+    <id>com.github.nosparrow.lumen.desktop</id>
+  </replaces>
+  <provides>
+    <binary>lumen</binary>
+  </provides>
+
+  <categories>
+    <category>Utility</category>
+    <category>Settings</category>
+  </categories>
+  <keywords>
+    <keyword>brightness</keyword>
+    <keyword>night light</keyword>
+    <keyword>DDC/CI</keyword>
+    <keyword>keyboard backlight</keyword>
+  </keywords>
+
+  <url type="homepage">https://github.com/NoSparrow/Lumen</url>
+  <url type="bugtracker">https://github.com/NoSparrow/Lumen/issues</url>
+  <url type="vcs-browser">https://github.com/NoSparrow/Lumen</url>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>Monitors and night light</caption>
+      <image>https://raw.githubusercontent.com/NoSparrow/Lumen/main/screenshots/lumen-1.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Keyboard backlight</caption>
+      <image>https://raw.githubusercontent.com/NoSparrow/Lumen/main/screenshots/lumen-2.png</image>
+    </screenshot>
+  </screenshots>
+
+  <content_rating type="oars-1.1"/>
+
+  <releases>
+    <release version="1.1.0" date="2026-12-14">
+      <description>
+        <ul>
+          <li>Night light with colour temperature, preview and per-monitor settings</li>
+          <li>Keyboard backlight control and an option that keeps it on</li>
+          <li>Monitors and Keyboard tabs, new icon</li>
+          <li>Uses Qt from the distribution: no virtual environment, about 600 MB less disk space</li>
+          <li>Hardware brightness now reaches the right monitor in multi-monitor setups</li>
+          <li>Custom monitor names are shown</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.0.0" date="2025-10-12"/>
+  </releases>
+</component>
